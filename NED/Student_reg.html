@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Registration Portal</h1>
+    <p>Review the available courses in the table below, then complete the registration form.</p>
+
+    <h2>Available Courses</h2>
+    <table border="1" width="100%">
+        <caption>
+            Computer Science Department Courses - A.Y. 2026
+        </caption>
+        <tr>
+            <th rowspan="2">Course Code</th>
+            <th rowspan="2">Course Name</th>
+            <th colspan="2">Schedule</th>
+        </tr>
+        <tr>
+            <th>Day</th>
+            <th>Time</th>
+        </tr>
+        <tr align="center">
+            <td>CS101</td>
+            <td>Introduction to Programming</td>
+            <td>Mon & Wed</td>
+            <td>9:00 - 10:00 AM</td>
+        </tr>
+        <tr align="center">
+            <td>CS102</td>
+            <td>Web Development Basics</td>
+            <td>Tue & Thu</td>
+            <td>1:00 - 2:00 PM</td>
+        </tr>
+        <tr align="center">
+            <td>CS103</td>
+            <td>Database System</td>
+            <td rowspan="2">Fri</td>
+            <td>10:00 - 12:00 NN</td>
+        </tr>
+        <tr align="center">
+            <td>CS104</td>
+            <td>Computer Network</td>
+            <td>1:00 - 3:00 PM</td>
+        </tr>
+    </table>
+
+    <form action="./Submitted.html" method="post">
+        <fieldset>
+            <legend>
+                <h2>Registration Form</h2>
+            </legend>
+
+            <label for="name">Full Name:</label>
+            <br>
+            <input 
+            type="text" 
+            id="name" 
+            placeholder="Lname, Fname, M.I.e">
+            <br />
+            <br />
+            
+            <label for="email">Email Address</label>
+            <br>
+            <input 
+            type="email"
+            id="email"
+            name="email"
+            placeholder="email@example.com"
+            required
+            >
+            <br />
+            <br />
+            
+            <p>Year Level</p>
+            <input type="radio" name="year" id="first" value="1st Year" required>
+            <label for="first">1st Year</label><br>
+            <input type="radio"name="year" id="second" value="2nd Year">
+            <label for="second">2nd Year</label><br>
+            <input type="radio"name="year" id="third" value="3rd Year">
+            <label for="third">3rd Year</label><br>
+            <input type="radio"name="year" id="fourth" value="4th Year">
+            <label for="fourth">4th Year</label><br>
+
+            <!-- Checkboxes -->
+            <p>Preferred Study Mode: (Optional)</p>
+            <input type="checkbox" id="online" name="mode" value="Online">
+            <label for="online">Online</label><br>
+            <input type="checkbox" id="onsite" name="mode" value="Onsite">
+            <label for="onsite">Onsite</label><br><br>
+
+            <!-- Dropdown -->
+            <label for="course"> Select Course:</label>
+            <select name="course" id="course">
+                <option value="">-- Choose a Course --</option>
+                <option value="">CS101-Introduction to Programming</option>
+                <option value="">CS102-Web Development Basics</option>
+                <option value="">CS103-Database System</option>
+                <option value="">CS104-Computer Network</option>
+        </select>
+        <br><br>
+
+             <!-- Textarea -->
+              <label for="comments">Additional Notes:</label><br>
+              <textarea name="comments" id="comments" rows="4" cols="40"></textarea>
+
+              <br><br>
+              <button type="submit">Register</button>
+              <button type="reset">Clear Form</button>
+        </fieldset>
+    </form>
+</body>
+</html>
